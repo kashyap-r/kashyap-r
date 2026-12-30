@@ -2,7 +2,7 @@
 
 # Hi, I'm Kashyap 👋
 
-**Data engineer with 20+ years in Python, SQL, Snowflake and AWS, now building AI platforms: RAG, LLM tooling and MLOps.**
+**Engineer with 20+ years in Data, Python, SQL, Snowflake and AWS, now building AI platforms: RAG, LLM tooling and MLOps.**
 
 I learn by building, and I write down the design decisions as I go.
 
